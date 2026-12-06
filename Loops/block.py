@@ -2,7 +2,7 @@ for _ in range(3):
     print("#" * 5)
 
 #here _ in range(3): prints 3 rows of  and * 5 prints 5.
-    Result:-
+    #Result:-
     #####
     #####
     #####

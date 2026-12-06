@@ -1,6 +1,6 @@
 #Dictionaries which are datastrctures that allows you to associate one value with another.
 #Syntax:-name_of_dictionary = {key1: value1, key2: value2, key3: value3, key4: value4} 
-"""
+
 members={
         "bhushan":"vasai",
         "alka":"vasai",
@@ -14,7 +14,7 @@ for member in members:
     print(member, members[member], sep=", ")
 
 #member in floop is key and members[member] is value. member will return bhushan where members[member] will return vasai. 
-"""
+
 """
 bhushan, vasai
 alka, vasai

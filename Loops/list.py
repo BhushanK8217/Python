@@ -1,13 +1,13 @@
 #syntax for list:- fruits["apple"] here we use [] to create a list.
 
 students = ["Bhushan", "Alka", "Vishwas", "Ananya"]
-"""
+
 print(students[0])
 
 for student in students:
     print(student)
 
-
+"""
 Bhushan
 Bhushan
 Alka
