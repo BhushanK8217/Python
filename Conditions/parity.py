@@ -23,8 +23,17 @@ def is_even(n):
 def is_even (n):
     return True if n% 2 == 0 else False
 """
-#Different type of syntax
 
 def is_even(n):
     return n%2==0
+
+#Different type of syntax
 main()
+
+"""
+Enter a number:-4
+Even
+
+Enter a number:-5
+Odd
+"""

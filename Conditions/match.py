@@ -1,4 +1,6 @@
+#match statements can be used to conditionally run code that matches certain values.
 name = input("Enter your name")
+
 """
 if name== "Bhushan":
     print("Vasai")
@@ -11,6 +13,7 @@ elif name=="Ananya":
 else:
     print("Who?")
 """
+
 """
 if name== "Bhushan" or name == "Alka" or name == "Vishwas":
     print("Vasai")
@@ -19,6 +22,7 @@ elif name== "Ananya":
 else:
     print("Who?")
 """
+
 """
 match name:
     case "Bhushan":
@@ -32,6 +36,7 @@ match name:
     case _:
         print("Who?")
 """
+
 match name:
     case "Bhushan" | "Alka" | "Vishwas":
         print("Vasai")
@@ -39,3 +44,12 @@ match name:
         print("Hedwade")
     case _:
         print("Who?")
+
+"""
+Result:-
+Enter your nameAlka   
+Vasai
+AND
+Enter your namekavita
+Who?
+"""
