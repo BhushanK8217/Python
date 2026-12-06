@@ -1,8 +1,7 @@
-"""for _ in range(3):
+for _ in range(3):
     print("#" * 5)
 
- here _ in range(3): prints 3 rows of #. 
-    and * 5 prints 5 #.
+#here _ in range(3): prints 3 rows of  and * 5 prints 5.
     Result:-
     #####
     #####
@@ -15,9 +14,11 @@ def print_column(vertical):
     print("#\n" * vertical, end="")
 
 main()
-    #
+"""
    #
    #
+   #
+"""
 def main():
     print_row(3)
 
@@ -25,16 +26,17 @@ def print_row(horizontal):
     print("#" * horizontal, end="")
 
 main()
+"""
  ### 
 """
-"""
+
 def main():
     print_square(3)
 
 def print_square(size):
     for i in range(size):
         print("#")
-"""
+
 
 
 def main():
