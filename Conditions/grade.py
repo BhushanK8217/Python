@@ -1,5 +1,5 @@
 score = int(input("Enter your score:-"))
-"""
+
 if score >=90 and score <= 100:
     print("Grade: A")
 elif score >=80 and socre < 90:
@@ -10,8 +10,7 @@ elif score >=60 and score < 70:
     print("Grade: D")
 else:
     print("Grade: F")
-"""
-"""
+
 if score >=90 <= 100:
     print("Grade: A")
 elif score >=80 < 90:
@@ -22,7 +21,6 @@ elif score >=60 < 70:
     print("Grade: D")
 else:
     print("Grade: F")
-"""
 
 if score >=90:
     print("Grade: A")

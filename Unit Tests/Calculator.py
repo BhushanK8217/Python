@@ -1,5 +1,5 @@
 def main():
-    x = int(input("Whats x? "))
+    x = input("Whats x? ")
     print("x square is ", square(x))
 
 def square(n):

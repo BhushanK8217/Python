@@ -1,5 +1,6 @@
+import pytest
+from Calculator import square
 
-"""
 def main():
     test_square()
 
@@ -70,14 +71,13 @@ def test_negative():
 
 def test_zero():
     assert square(0) == 0
-
+"""
 test_calculator.py ...                                                               [100%] 
 
 ==================================== 3 passed in 0.02s ==================================== 
 
 """
-import pytest
-from Calculator import square
+
 
 def test_positive():
     assert square(2) == 4

@@ -1,8 +1,9 @@
-"""
+
 x = float(input("enter your first  number")) 
 y =float( input("enter your second  number"))
 
 z= round(x+y)
+"""
     syntax:-
            round(number[, ndigits])
     here, number is just an arguments and [, ndigits] is optional argument which it can just 
