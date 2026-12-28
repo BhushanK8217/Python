@@ -37,7 +37,7 @@ with open("students.csv") as file:
 
 for student in students:
     print(f"{student['name']} is {student['age']} years.")
-"""
+
 
 students = []
 
@@ -57,3 +57,27 @@ for student in sorted(students, key= get_age, reverse=True):
     print(f"{student['name']} is {student['age']} years.")
 #sorting the list accorinding to specific key, like age or name
 #to get the value of a specific label we need to define a function where we need to specify the key for which we need to sort.
+
+
+students = []
+
+with open("students.csv") as file:
+    for line in file:
+        name, place = line.rstrip(). split(",")
+        student = {"name": name, "place": place}
+        students.append(student)
+
+for student in sorted(students, key=lambda student: student["name"]):
+    print(f"{student['name']} is grown in {student['place']}.")    
+#lambda is a built in python function which can be used multiply and its use is to return a value of a specific key.
+"""
+import csv
+students = []
+
+with open("students.csv") as file:
+    reader = csv.reader(file)
+    for name, place in reader:
+        students.append({"name": name, "place": place})
+
+for student in sorted(students, key=lambda student: student["name"]):
+    print(f"{student['name']} is grown in {student['place']}")
